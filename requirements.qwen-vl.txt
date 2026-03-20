@@ -1,0 +1,9 @@
+# Install these inside a dedicated virtual environment for this script.
+# Torch builds depend on your CUDA/runtime, so keep torch-related versions aligned with your system.
+jinja2>=3.1.0
+packaging>=23.0
+transformers>=4.57.0
+accelerate>=1.13.0
+bitsandbytes>=0.49.0
+qwen-vl-utils>=0.0.14
+pillow>=10.0.0
